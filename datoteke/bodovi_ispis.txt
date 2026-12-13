@@ -1,0 +1,4 @@
+studenata: 12
+prosjek: 57.25
+prolaz: 8
+najbolji: 92
